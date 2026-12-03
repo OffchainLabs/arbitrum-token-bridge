@@ -2,7 +2,7 @@ name: "PR Title Check"
 # PR title is checked according to https://www.conventionalcommits.org/en/v1.0.0/
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - edited
